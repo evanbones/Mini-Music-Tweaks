@@ -47,6 +47,9 @@
   "config.music_tweaks.show_music_id_in_toast": "Show Music ID in Toast",
   "config.music_tweaks.show_music_id_in_toast.tooltip": "Displays the music sound ID directly on the toast popup. Also automatically shown when Advanced Tooltips (F3+H) is active.",
 
+  "config.music_tweaks.right_align_toast_text": "Right-Align Toast Text",
+  "config.music_tweaks.right_align_toast_text.tooltip": "Aligns the music toast text to the right side of the toast instead of the left.",
+
   "config.music_tweaks.log_missing_artists": "Log Missing Artists",
   "config.music_tweaks.log_missing_artists.tooltip": "Logs the music ID and title to the game log/console whenever a song without an artist starts playing.",
 

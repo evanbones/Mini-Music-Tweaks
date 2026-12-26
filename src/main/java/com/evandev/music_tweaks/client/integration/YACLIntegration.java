@@ -76,6 +76,8 @@ public class YACLIntegration {
                         () -> config.playToastSound, val -> config.playToastSound = val))
                 .option(createBoolOption("show_music_id_in_toast", false,
                         () -> config.showMusicIdInToast, val -> config.showMusicIdInToast = val))
+                .option(createBoolOption("right_align_toast_text", false,
+                        () -> config.rightAlignToastText, val -> config.rightAlignToastText = val))
                 .option(createBoolOption("log_missing_artists", true,
                         () -> config.logMissingArtists, val -> config.logMissingArtists = val))
                 .option(createBoolOption("play_music_when_paused", true,

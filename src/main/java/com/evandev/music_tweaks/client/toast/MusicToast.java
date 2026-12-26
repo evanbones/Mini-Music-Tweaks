@@ -137,6 +137,10 @@ public class MusicToast implements Toast {
         return musicId != null && (ModConfig.get().showMusicIdInToast || Minecraft.getInstance().options.advancedItemTooltips);
     }
 
+    private static int textX(int textWidth, int toastWidth) {
+        return ModConfig.get().rightAlignToastText ? toastWidth - 8 - textWidth : 30;
+    }
+
     @Override
     public int width() {
         Font font = Minecraft.getInstance().font;
@@ -238,10 +242,11 @@ public class MusicToast implements Toast {
         boolean showId = shouldShowMusicId();
 
         if (showId) {
-            guiGraphics.drawString(font, this.displayText, 30, 6, 0xFFFFFFFF);
-            guiGraphics.drawString(font, this.musicId.toString(), 30, 16, 0xFFAAAAAA);
+            String id = this.musicId.toString();
+            guiGraphics.drawString(font, this.displayText, textX(font.width(this.displayText), currentWidth), 6, 0xFFFFFFFF);
+            guiGraphics.drawString(font, id, textX(font.width(id), currentWidth), 16, 0xFFAAAAAA);
         } else {
-            guiGraphics.drawString(font, this.displayText, 30, 12, 0xFFFFFFFF);
+            guiGraphics.drawString(font, this.displayText, textX(font.width(this.displayText), currentWidth), 12, 0xFFFFFFFF);
         }
 
         boolean currentMenuOpen = isMenuOpen();

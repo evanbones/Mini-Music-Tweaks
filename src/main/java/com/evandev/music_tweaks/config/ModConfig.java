@@ -66,6 +66,9 @@ public class ModConfig {
 
     @SerializedName("show_music_id_in_toast")
     public boolean showMusicIdInToast = false;
+
+    @SerializedName("right_align_toast_text")
+    public boolean rightAlignToastText = false;
     //?}
 
     public static ModConfig get() {
